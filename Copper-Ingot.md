@@ -1,0 +1,2 @@
+Copper Ingots are found by smelting Copper Ore. LabStuff's copper and other MC mod's copper ingots can be used interchangeably as of LabStuff 2.0.
+Copper is used throughout the mod as a conductive material and a staple in almost every recipe for anything that uses electricity.
