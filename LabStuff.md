@@ -1,0 +1,1 @@
+The LabStuff mod by KeeganDeathman is a mod that adds advanced technology into minecraft to allow players to build their own lab, where they make and show off all their cool stuff. If they so please, they can also make an adventure map with this mod, or a youtube video, or even a nice little server with a computer store, its minecraft, do what you want!
