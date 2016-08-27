@@ -1,0 +1,1 @@
+The Circuit Design Table is a simple block that creates Circuit Designs. It takes in paper, and puts out a design based on the GUI
